@@ -1,5 +1,5 @@
 [colors]
-background = "#302b3bFF"
+background = "#26222fFF"
 text_primary = "#f2f2f3FF"
 text_muted = "#b1afb6FF"
 accent_primary = "#a086dcFF"
@@ -20,7 +20,7 @@ badge = "#a086dcFF"
 workspace_background = "#1d1a23FF"
 
 [colors.tab_bar]
-background = "#302b3bFF"
+background = "#26222fFF"
 text = "#b1afb6FF"
 active = "#a086dcFF"
 active_text = "#1d1b22FF"
@@ -30,7 +30,7 @@ urgent = "#fd4663FF"
 urgent_text = "#1d1b22FF"
 
 [colors.title_bar]
-background = "#302b3bFF"
+background = "#26222fFF"
 background_unfocused = "#1d1a23FF"
 text = "#f2f2f3FF"
 text_unfocused = "#b1afb6FF"
