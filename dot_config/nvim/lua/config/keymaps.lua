@@ -11,6 +11,7 @@ unmap("n", "gri")
 unmap("n", "gra")
 unmap("n", "grn")
 
+map("n", "gd", vim.lsp.buf.definition, { desc = "Go to Definition" })
 map("n", "u", "<cmd>silent undo<cr>", { desc = "which_key_ignore", remap = true })
 map("n", "<C-R>", "<cmd>silent redo<cr>", { desc = "which_key_ignore", remap = true })
 
